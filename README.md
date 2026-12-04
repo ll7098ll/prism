@@ -1,21 +1,62 @@
 <div align="center">
-  <h1>🌟 PRISM</h1>
-  <p><b>AI 기반 넥스트 제너레이션 인터랙티브 교과서</b></p>
-  <p><i>"지식을 읽는 것이 아니라, 경험하는 미래형 학습 플랫폼"</i></p>
 
-  [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
-  [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-  [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white)](https://firebase.google.com/)
-  [![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlebard&logoColor=white)](https://deepmind.google/technologies/gemini/)
-  [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+![PRISM Banner](./docs/assets/banner.svg)
+
+# PRISM
+
+**국가 교육과정 기반 생성형 AI 인터랙티브 스토리텔링 교과서 플랫폼**  
+*Next-Generation AI-Powered Interactive Storytelling Textbook Platform*
+
+![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![AI](https://img.shields.io/badge/AI-Google_Gemini-7C3AED?style=flat-square&logo=google&logoColor=white) ![Backend](https://img.shields.io/badge/Backend-Firebase_Firestore-DD2C00?style=flat-square&logo=firebase&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-6366F1?style=flat-square)](./LICENSE)
+
+[✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+
 </div>
 
-<br />
+---
 
-> [!NOTE]
-> **PRISM (Personalized Reactive Interactive Story Module)** 은 국가 교육과정에 인공지능(GenAI) 기술을 결합하여 학생들에게 몰입형 스토리텔링과 상호작용적 학습 경험을 제공하는 혁신적인 맞춤형 교육 플랫폼입니다.
+## ✨ 핵심 기능
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="국가별 교육과정 & 교과 모듈 체계" />
+      <strong>국가별 교육과정 & 교과 모듈 체계</strong><br/><br/>
+      한국·미국·일본 등 다국어 교육과정 프로필을 설정하고 과목별 학습 모듈을 맞춤형으로 탐색합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f2.svg" width="32" align="left" hspace="10" alt="생성형 AI 인터랙티브 스토리 모드" />
+      <strong>생성형 AI 인터랙티브 스토리 모드</strong><br/><br/>
+      Google Gemini API와 결합해 추상적 교과 개념을 참여형 스토리텔링과 탐구 대화로 경험합니다.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f3.svg" width="32" align="left" hspace="10" alt="어휘 · 대시보드 · 형성평가 통합 루프" />
+      <strong>어휘 · 대시보드 · 형성평가 통합 루프</strong><br/><br/>
+      핵심 어휘 학습, 스토리 체험, 형성평가 퀴즈, 성취 배지(Achievements)까지 완결된 학습 사이클을 제공합니다.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="Firebase 인증·Firestore 보안 규칙 완비" />
+      <strong>Firebase 인증·Firestore 보안 규칙 완비</strong><br/><br/>
+      학습자 프로필과 진도 데이터를 Firestore 보안 명세(`firestore.rules`, `security_spec.md`)에 따라 안전하게 관리합니다.
+    </td>
+  </tr>
+</table>
 
 ---
+
+## 🏗️ 아키텍처 및 워크플로
+
+<div align="center">
+
+![PRISM Architecture & Workflow](./docs/assets/architecture.svg)
+
+</div>
+
+---
+
+## 📖 상세 안내 및 가이드
 
 ## 🎯 1. 서비스 선순환 구조 (Value Flow)
 

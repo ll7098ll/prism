@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-label="PRISM Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1117"/>
+      <stop offset="55%" stop-color="#151822"/>
+      <stop offset="100%" stop-color="#1B1F2E"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="14%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.065"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#dotgrid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow1)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Left Brand Logo Mark -->
+  <g transform="translate(56, 68)">
+    <rect width="72" height="72" rx="18" fill="#151822"/>
+    <rect x="1" y="1" width="70" height="70" rx="17" stroke="#6366F1" stroke-opacity="0.38" stroke-width="1.8"/>
+    
+    <path d="M36 14L40.5 31.5L58 36L40.5 40.5L36 58L31.5 40.5L14 36L31.5 31.5L36 14Z" fill="#6366F1" fill-opacity="0.26" stroke="#6366F1" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="36" cy="36" r="5" fill="#A855F7"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(148, 74)">
+    <text x="0" y="34" fill="#F8FAFC" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="36" font-weight="800" letter-spacing="-0.02em">PRISM</text>
+    <rect x="170" y="9" width="112" height="24" rx="12" fill="#6366F1" fill-opacity="0.18" stroke="#6366F1" stroke-opacity="0.5"/>
+    <text x="226" y="25" fill="#A855F7" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700" text-anchor="middle">AI Textbook</text>
+    <text x="0" y="66" fill="#A1A1AA" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="16.5" font-weight="500">지식을 읽는 것이 아니라 경험하는 다국어·국가 교육과정 기반 AI 인터랙티브 학습 플랫폼</text>
+  </g>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 188)" font-family="Pretendard, 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, sans-serif" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="165" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="17" cy="18" r="4" fill="#6366F1"/>
+    <text x="29" y="22.5" fill="#E4E4E7">8개국 교육과정 대응</text>
+    <rect x="175" y="0" width="160" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="192" cy="18" r="4" fill="#A855F7"/>
+    <text x="204" y="22.5" fill="#E4E4E7">AI 스토리텔링 학습</text>
+    <rect x="345" y="0" width="174" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="362" cy="18" r="4" fill="#38BDF8"/>
+    <text x="374" y="22.5" fill="#E4E4E7">어휘·평가·성취 배지</text>
+    <rect x="529" y="0" width="195" height="36" rx="10" fill="#212430" stroke="#FFFFFF" stroke-opacity="0.11"/>
+    <circle cx="546" cy="18" r="4" fill="#F472B6"/>
+    <text x="558" y="22.5" fill="#E4E4E7">Firebase · Gemini AI</text>
+  </g>
+
+  <!-- Footer Tech Meta -->
+  <text x="56" y="268" fill="#71717A" font-family="'JetBrains Mono', monospace" font-size="11.5">React 19 · TypeScript · Tailwind CSS v4 · Vite · Firebase · Google Gemini</text>
+
+  <!-- Right Stylized Preview Card -->
+  <g transform="translate(812, 46)">
+    
+    <rect width="332" height="228" rx="14" fill="#1C1E26" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+    <rect width="332" height="28" rx="14" fill="#252834"/>
+    <rect y="14" width="332" height="14" fill="#252834"/>
+    <circle cx="16" cy="14" r="3.5" fill="#FF5F56"/>
+    <circle cx="28" cy="14" r="3.5" fill="#FFBD2E"/>
+    <circle cx="40" cy="14" r="3.5" fill="#27C93F"/>
+    <rect x="104" y="8" width="124" height="12" rx="6" fill="#14161D"/>
+    <text x="166" y="17" fill="#A1A1AA" font-family="'JetBrains Mono', monospace" font-size="8" text-anchor="middle">/prism/story-mode</text>
+    <rect x="12" y="38" width="82" height="178" rx="8" fill="#151720" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="20" y="48" width="66" height="18" rx="4" fill="#6366F1" fill-opacity="0.24" stroke="#6366F1" stroke-opacity="0.6"/>
+    <rect x="20" y="74" width="66" height="14" rx="4" fill="#252836"/>
+    <rect x="20" y="94" width="66" height="14" rx="4" fill="#252836"/>
+    <rect x="20" y="114" width="66" height="14" rx="4" fill="#252836"/>
+    <rect x="20" y="140" width="66" height="66" rx="6" fill="#1D202C"/>
+    <rect x="28" y="152" width="50" height="6" rx="3" fill="#A855F7"/>
+    <rect x="28" y="166" width="38" height="6" rx="3" fill="#38BDF8"/>
+    <rect x="28" y="180" width="44" height="6" rx="3" fill="#6366F1"/>
+    <rect x="102" y="38" width="218" height="178" rx="8" fill="#13151D" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <rect x="114" y="48" width="76" height="16" rx="5" fill="#A855F7" fill-opacity="0.2"/>
+    <text x="152" y="59" fill="#A855F7" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">CURRICULUM</text>
+    <rect x="114" y="72" width="194" height="10" rx="3" fill="#F1F5F9" fill-opacity="0.85"/>
+    <rect x="114" y="90" width="176" height="7" rx="3" fill="#94A3B8" fill-opacity="0.5"/>
+    <rect x="114" y="103" width="188" height="7" rx="3" fill="#94A3B8" fill-opacity="0.4"/>
+    <rect x="114" y="116" width="152" height="7" rx="3" fill="#94A3B8" fill-opacity="0.4"/>
+    <rect x="114" y="136" width="92" height="68" rx="6" fill="#1E2130" stroke="#6366F1" stroke-opacity="0.45"/>
+    <rect x="124" y="148" width="48" height="7" rx="3" fill="#6366F1"/>
+    <rect x="124" y="164" width="72" height="6" rx="3" fill="#CBD5E1" fill-opacity="0.5"/>
+    <rect x="124" y="178" width="60" height="6" rx="3" fill="#CBD5E1" fill-opacity="0.35"/>
+    <rect x="216" y="136" width="92" height="68" rx="6" fill="#1E2130" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <rect x="226" y="148" width="52" height="7" rx="3" fill="#38BDF8"/>
+    <rect x="226" y="164" width="72" height="6" rx="3" fill="#CBD5E1" fill-opacity="0.5"/>
+    <rect x="226" y="178" width="58" height="6" rx="3" fill="#CBD5E1" fill-opacity="0.35"/>
+  </g>
+</svg>
