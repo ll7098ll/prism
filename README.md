@@ -9,7 +9,7 @@
 
 ![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![AI](https://img.shields.io/badge/AI-Google_Gemini-7C3AED?style=flat-square&logo=google&logoColor=white) ![Backend](https://img.shields.io/badge/Backend-Firebase_Firestore-DD2C00?style=flat-square&logo=firebase&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-6366F1?style=flat-square)](./LICENSE)
 
-[✨ 핵심 기능](#-핵심-기능) · [🏗️ 아키텍처 & 흐름](#️-아키텍처-및-워크플로) · [📖 상세 문서](#-상세-안내-및-가이드)
+[✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-6-설치-및-환경-세팅-quick-start)
 
 </div>
 
@@ -39,14 +39,14 @@
     <td width="50%" valign="top">
       <img src="./docs/assets/icons/f4.svg" width="32" align="left" hspace="10" alt="Firebase 인증·Firestore 보안 규칙 완비" />
       <strong>Firebase 인증·Firestore 보안 규칙 완비</strong><br/><br/>
-      학습자 프로필과 진도 데이터를 Firestore 보안 명세(`firestore.rules`, `security_spec.md`)에 따라 안전하게 관리합니다.
+      학습자 프로필과 진도 데이터를 Firestore 보안 명세(<code>firestore.rules</code>, <code>security_spec.md</code>)에 따라 안전하게 관리합니다.
     </td>
   </tr>
 </table>
 
 ---
 
-## 🏗️ 아키텍처 및 워크플로
+## 🔄 아키텍처 및 워크플로
 
 <div align="center">
 
@@ -55,8 +55,6 @@
 </div>
 
 ---
-
-## 📖 상세 안내 및 가이드
 
 ## 🎯 1. 서비스 선순환 구조 (Value Flow)
 
@@ -89,7 +87,7 @@ graph LR
 
 ---
 
-## 🚀 3. 주요 기능 (Key Features)
+## 🚀 3. 학습 · 제작 세부 기능
 
 - 🧠 **에이전틱 스토리 엔진**: **Gemini 3.1 Flash** 모델을 활용, 학습자의 **학교급(초등/중등/고등)** 에 최적화된 문장 길이 및 어휘 수준으로 시나리오를 동적 생성합니다.
 - 🎨 **멀티모달 시각화**: **Gemini 2.5 Flash Image** 를 이용하여 장면별 맞춤형 테마 및 배경 이미지를 실시간 렌더링합니다.
