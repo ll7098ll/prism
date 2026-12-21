@@ -7,7 +7,7 @@
 **국가 교육과정 기반 생성형 AI 인터랙티브 스토리텔링 교과서 플랫폼**  
 *Next-Generation AI-Powered Interactive Storytelling Textbook Platform*
 
-![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![AI](https://img.shields.io/badge/AI-Google_Gemini-7C3AED?style=flat-square&logo=google&logoColor=white) ![Backend](https://img.shields.io/badge/Backend-Firebase_Firestore-DD2C00?style=flat-square&logo=firebase&logoColor=white) [![License: MIT](https://img.shields.io/badge/License-MIT-6366F1?style=flat-square)](./LICENSE)
+![React](https://img.shields.io/badge/React-19_TypeScript-3178C6?style=flat-square&logo=react&logoColor=61DAFB) ![AI](https://img.shields.io/badge/AI-Google_Gemini-7C3AED?style=flat-square&logo=google&logoColor=white) ![Backend](https://img.shields.io/badge/Backend-Firebase_Firestore-DD2C00?style=flat-square&logo=firebase&logoColor=white) [![CI](https://github.com/ll7098ll/prism/actions/workflows/ci.yml/badge.svg)](https://github.com/ll7098ll/prism/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-6366F1?style=flat-square)](./LICENSE)
 
 [✨ 핵심 기능](#-핵심-기능) · [🔄 아키텍처](#-아키텍처-및-워크플로) · [🚀 빠른 시작](#-6-설치-및-환경-세팅-quick-start)
 
@@ -20,7 +20,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="국가별 교육과정 & 교과 모듈 체계" />
+      <img src="./docs/assets/icons/f1.svg" width="32" align="left" hspace="10" alt="국가별 교육과정 &amp; 교과 모듈 체계" />
       <strong>국가별 교육과정 & 교과 모듈 체계</strong><br/><br/>
       한국·미국·일본 등 다국어 교육과정 프로필을 설정하고 과목별 학습 모듈을 맞춤형으로 탐색합니다.
     </td>
@@ -81,7 +81,7 @@ graph LR
 | 🎯 Core Value | 💡 Description | 🛠 Technology / Feature |
 | :--- | :--- | :--- |
 | **몰입형 경험** | 비주얼 노벨 스타일의 인터페이스 및 Particles 인공지능 효과 | `React`, `Framer Motion`, `Magic UI` |
-| **초개인화 학습** | 관심사와 학교급(초/중/고)을 AI가 인지하여 맞춤형 시나리오 & 어조 생성 | `Gemini 3.1 Flash Prompting` |
+| **초개인화 학습** | 관심사와 학교급(초/중/고)을 AI가 인지하여 맞춤형 시나리오 & 어조 생성 | `Gemini 3 Flash Prompting` |
 | **글로벌 스케일** | 8개국 × 3개 학교급 × 3개 과목 × 4개 단원 = 총 288개 표준형 모듈 탑재 | `i18n`, `Global Curriculum Schema` |
 | **데이터 영속성** | Firebase 기반 학습 이력 보존 및 기존 프로필/성취도 자동 연동 | `Firebase Firestore / Auth` |
 
@@ -89,7 +89,7 @@ graph LR
 
 ## 🚀 3. 학습 · 제작 세부 기능
 
-- 🧠 **에이전틱 스토리 엔진**: **Gemini 3.1 Flash** 모델을 활용, 학습자의 **학교급(초등/중등/고등)** 에 최적화된 문장 길이 및 어휘 수준으로 시나리오를 동적 생성합니다.
+- 🧠 **에이전틱 스토리 엔진**: **Gemini 3 Flash (`gemini-3-flash-preview`)** 모델을 활용, 학습자의 **학교급(초등/중등/고등)** 에 최적화된 문장 길이 및 어휘 수준으로 시나리오를 동적 생성합니다.
 - 🎨 **멀티모달 시각화**: **Gemini 2.5 Flash Image** 를 이용하여 장면별 맞춤형 테마 및 배경 이미지를 실시간 렌더링합니다.
 - 🌍 **글로벌 교육과정**: 한국, 미국, 일본, 영국 등 8개국 표준 교육과정 기반 **288개 모듈** 이 내장되어 있습니다.
 - 🎮 **인터랙티브 활동**: 학년별 수준에 맞춘 용어 매칭 게임, 가치 판단 투표, 사례 연구 퀴즈를 제공합니다.
@@ -107,7 +107,7 @@ graph LR
 ### ⚙️ Backend & AI
 > 서버리스 인증 및 멀티모달 대형 언어 모델 통신
 * **Database & Auth**: `Firebase` (Firestore, Authentication)
-* **Intelligence**: `Google Gemini API` (3.1 Flash, 2.5 Flash Image)
+* **Intelligence**: `Google Gemini API` (`gemini-3-flash-preview`, `gemini-2.5-flash-image`)
 
 ---
 
